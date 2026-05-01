@@ -1,5 +1,14 @@
 # 🗳️ Election-Mitra
 
+<p align="center">
+  <img src="./screenshot.png" alt="Election-Mitra Desktop UI" height="400"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./screenshot2.png" alt="Election-Mitra Mobile UI" height="400"/>
+</p>
+<p align="center">
+  <em>A sleek, multilingual voter action plan generator powered by Google Gemini.</em>
+</p>
+
 Election-Mitra is a modern, responsive web application designed to help Indian citizens prepare for upcoming elections. By leveraging the **Google Gemini AI SDK**, the app generates personalized, highly-actionable 3-step action plans based on a user's specific voting status (e.g., turning 18, moving to a new city, or losing a Voter ID).
 
 ## ✨ Features
@@ -44,3 +53,6 @@ Election-Mitra is a modern, responsive web application designed to help Indian c
    ```
 
 5. Open your browser and navigate to `http://localhost:3000`.
+
+## 🏆 Built for PromptWars
+This project was built and submitted for the **Virtual: PromptWars India**, focusing on the "Election Process Education" vertical.
