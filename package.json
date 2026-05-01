@@ -1,0 +1,36 @@
+{
+  "name": "election-mitra",
+  "version": "1.0.0",
+  "description": "A smart web application that generates personalized voting action plans for Indian citizens using the Gemini AI.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flash4hash/Election-Mitra.git"
+  },
+  "keywords": [
+    "election",
+    "voting",
+    "india",
+    "gemini-ai",
+    "generative-ai",
+    "hackathon"
+  ],
+  "author": "Election-Mitra Team",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/flash4hash/Election-Mitra/issues"
+  },
+  "homepage": "https://github.com/flash4hash/Election-Mitra#readme",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
