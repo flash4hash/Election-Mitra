@@ -2,8 +2,6 @@
 
 <p align="center">
   <img src="./screenshot.png" alt="Election-Mitra Desktop UI" height="400"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./screenshot2.png" alt="Election-Mitra Mobile UI" height="400"/>
 </p>
 <p align="center">
   <em>A sleek, multilingual voter action plan generator powered by Google Gemini.</em>

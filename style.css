@@ -560,7 +560,8 @@ select option {
         color: #000000 !important;
         box-shadow: none !important;
         text-shadow: none !important;
-        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact; /* Safari fallback */
     }
 
     /* Reveal the print context header block */
